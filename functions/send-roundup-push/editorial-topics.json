@@ -1,0 +1,1607 @@
+{
+  "rq_ed_civicnotes_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_01_2d6d9ab3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_civicnotes_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_02_1a6e0bcc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_03_abc972a8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_04_a3ede824/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_05_f18ce909/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_06_112e4b31/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_07_3fb9f33f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_08_08714fe8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_civicnotes_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_09_31f37ebe/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_civicnotes_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_10_1f2bc612/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_civicnotes_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_11_fde6f95d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_civicnotes_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_12_52583aa2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_civicnotes_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_civicnotes_13_e6f6b0f3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_01_09f47cc8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_02_3be03a45/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_03_80db51a3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_04_77a58802/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_05_53fecc82/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_06_ba83803d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_07_96e03556/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_08_44a1a525/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_09_112f347b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_10_5c5f15aa/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_parliamentbrief_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_11_7609c082/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_parliamentbrief_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_12_9f753f48/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_parliamentbrief_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_parliamentbrief_13_831b6e3f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_01_4fe57f2a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_rightsdesk_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_02_37798579/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_rightsdesk_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_03_3d77c902/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_rightsdesk_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_04_da4f1807/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_rightsdesk_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_05_f868a8ca/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_rightsdesk_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_06_e81bb081/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_07_48eb6a34/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_08_e5bb0dea/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_09_e2cef3d7/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_10_1f211bf7/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_11_85aec5da/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_12_8a59fd8f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_rightsdesk_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_rightsdesk_13_43ca3a78/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_01_be394150/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_02_f2ab3dbe/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_03_91e41f21/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "education"
+    ]
+  },
+  "rq_ed_policyprimer_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_04_49702abb/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "education"
+    ]
+  },
+  "rq_ed_policyprimer_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_05_14acfbd7/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_06_1dc001bc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_07_f1db5a10/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_08_194a29e5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_09_6244ae6f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_10_9b5330b2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_policyprimer_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_11_0f3817eb/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_policyprimer_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_12_0f11fc06/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_policyprimer_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_policyprimer_13_4a0616ca/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_economynotes_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_01_816c711b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_02_1078ae72/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_03_2a6c24ae/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_04_0fadb995/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_05_63339307/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_06_9be0ee2e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_07_4c8be911/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_08_3faf7d89/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_09_684fdc71/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_10_3958f6ab/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_11_536781f3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_economynotes_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_12_951eae89/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_economynotes_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_economynotes_13_355927e8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_electionbasics_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_01_a09403ed/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_electionbasics_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_02_e2ea4ca3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_electionbasics_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_03_6d059dfd/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_electionbasics_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_04_4fe1b7e1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_electionbasics_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_05_7cb8e6eb/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_electionbasics_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_06_3895c628/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_electionbasics_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_07_97e02376/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_electionbasics_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_08_b418d142/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_electionbasics_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_09_aac2ada6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_electionbasics_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_10_d015eb8b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "science"
+    ]
+  },
+  "rq_ed_electionbasics_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_11_1ec33083/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "science"
+    ]
+  },
+  "rq_ed_electionbasics_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_electionbasics_12_28b6a6dd/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_worldlens_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_01_070165ff/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "science"
+    ]
+  },
+  "rq_ed_worldlens_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_02_479fff45/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "science"
+    ]
+  },
+  "rq_ed_worldlens_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_03_151d8d4a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_04_27a16842/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_05_7e49ef7e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_06_5fa655b3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_07_0a31d0aa/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_08_d5e39d69/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_09_731b6db5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_worldlens_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_10_91e1f540/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_worldlens_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_11_e22e41c2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_worldlens_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_worldlens_12_9619c181/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_tradenotes_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_01_b913e955/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_tradenotes_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_02_a03412ef/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_tradenotes_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_03_699aa667/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_04_9bc502b6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_05_85b6efb4/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_06_7aeded9d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_07_729b8be5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_08_78f5b354/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_09_c20f1cef/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_tradenotes_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_10_71ebae56/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_tradenotes_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_11_edc08e56/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_tradenotes_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tradenotes_12_c29ceb9e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_01_d96dd499/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_02_88b618b1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_03_1fab1215/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_04_371fb75d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_05_96bb402a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_06_5486c9d9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_07_3ece735d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_08_b58bd5d2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_climatepolicy_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_09_2ba94c01/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_climatepolicy_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_10_8bc5c676/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_climatepolicy_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_11_862c7b31/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_climatepolicy_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_climatepolicy_12_5b5d307e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_newssense_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_01_07bfc1ae/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "community"
+    ]
+  },
+  "rq_ed_newssense_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_02_5ae1777e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "economy"
+    ]
+  },
+  "rq_ed_newssense_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_03_fe2c444c/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_04_758cdc11/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_05_60ca3f2b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_06_de3b978d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "education"
+    ]
+  },
+  "rq_ed_newssense_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_07_9d9f404a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "transport"
+    ]
+  },
+  "rq_ed_newssense_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_08_2d55d0c5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news"
+    ]
+  },
+  "rq_ed_newssense_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_09_6091bf52/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_10_c5380a09/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_11_8eb1df60/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_newssense_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_newssense_12_550fc4fc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "news",
+      "public_affairs"
+    ]
+  },
+  "rq_ed_orbitnotes_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_01_03a2d13b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_02_e7da4887/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_03_2e8a0486/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_orbitnotes_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_04_9758acde/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_05_81e10b84/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_06_373bb7b6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_orbitnotes_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_07_74f2536a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_08_8fe054c8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_09_ce04ad4b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_10_ed1fddb9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_orbitnotes_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_11_36b3c11d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_orbitnotes_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_12_c07cec4a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_orbitnotes_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_orbitnotes_13_d8dbc9f9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_01_2244d7bc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_02_83f36e45/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_03_67cfe0b8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_04_d551fd1e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_earthinbrief_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_05_27d59528/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_earthinbrief_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_06_b6295c20/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_earthinbrief_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_07_d87ab977/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_08_b6b1ea67/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "technology"
+    ]
+  },
+  "rq_ed_earthinbrief_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_09_cca05bf0/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "technology"
+    ]
+  },
+  "rq_ed_earthinbrief_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_10_a3d98a8a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_11_9a0b50d5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_earthinbrief_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_12_b1a2c1dd/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_earthinbrief_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_earthinbrief_13_f6f5fecb/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_waterworks_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_01_253515b9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_02_bf10fb0f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_waterworks_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_03_37c02984/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_waterworks_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_04_dca8007c/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_05_d8db593f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_waterworks_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_06_ac41cfea/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_07_7ffc3115/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_waterworks_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_08_ac5284b3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_waterworks_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_09_c6fd43ad/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_10_88ca6ded/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_11_547b7df9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_12_39d4bd09/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_waterworks_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_waterworks_13_f57f1b98/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_01_709da631/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_digitalhabits_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_02_d5f5ef94/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_03_61cc2fed/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_digitalhabits_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_04_7d7c940f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_05_92da9710/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_06_1d6380be/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_07_bef18e7f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_08_43ade154/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "technology"
+    ]
+  },
+  "rq_ed_digitalhabits_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_09_eded91ba/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_digitalhabits_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_10_09f9b08b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_11_4a7378cc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_digitalhabits_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_digitalhabits_12_c62550a6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_01_54714269/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_02_aaaf9415/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_03_8bbdb4b7/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_04_593809f5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_05_9b638494/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "nature"
+    ]
+  },
+  "rq_ed_clearthinking_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_06_aa08b661/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts"
+    ]
+  },
+  "rq_ed_clearthinking_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_07_d85b957e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_clearthinking_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_08_f3246f03/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_clearthinking_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_09_eec31929/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_clearthinking_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_10_0f513887/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_clearthinking_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_11_f5f4edc1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_clearthinking_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_clearthinking_12_4c5e5d25/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "facts",
+      "science"
+    ]
+  },
+  "rq_ed_scrollbreak_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_01_85d02117/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_02_8d1b80bc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_03_a3d30d7c/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_04_066c436b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_05_6f7e89d2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_06_80ebd457/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_07_202e5c3e/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_08_47a286ee/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_09_4442b018/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_10_238f0f3b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_11_c35d98f2/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_12_04e3ac3c/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_scrollbreak_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_scrollbreak_13_116322b6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_01_285be40c/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_02_b28cb6d0/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_03_4f6d90ac/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_04_145be0fc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_05_dfaa36fb/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_06_6f1cd207/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_07_05d5c9fc/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_08_20c7a16f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_09_c21fa746/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_10_568ea3b3/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_11_fb54cc94/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_12_ccf73be6/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_deskcomedy_13": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_deskcomedy_13_06c09522/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_01_bd3533c1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_02_03ca26f1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_03_63079bf9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_04_1c3285b8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_05_3983e0a4/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_06_344ca1ce/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_07_c5bc152f/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_08_4d3e969d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_09_a4033dfd/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_10_0a7c69b5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_11_727c91e1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_gharwalelog_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_gharwalelog_12_6a528f68/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_01_8edd1c0d/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_02_8048f232/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_03_27f58840/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_04_2ff6e771/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_05_0c5233a5/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_06_d1b62174/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_07_86d62255/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_08_b8027171/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_09_04e398c8/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_10_7b217f2b/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_11_49666204/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_tinychaos_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_tinychaos_12_666f9ab1/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "humour"
+    ]
+  },
+  "rq_ed_smallgoodthings_01": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_01_0fab37aa/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_02": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_02_1638c599/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_03": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_03_630737e9/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_04": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_04_845c2b4a/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_05": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_05_39c914af/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_06": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_06_aaeb0515/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_07": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_07_84f0b870/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_08": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_08_0b2d4013/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_09": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_09_07f37e26/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_10": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_10_e7f19132/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_11": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_11_f1420118/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  },
+  "rq_ed_smallgoodthings_12": {
+    "mediaUrl": "https://sgp.cloud.appwrite.io/v1/storage/buckets/media/files/rqrc_smallgoodthings_12_28a33661/view?project=6a5c549c000d43db7b2b",
+    "topics": [
+      "culture"
+    ]
+  }
+}

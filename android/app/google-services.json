@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400448671982",
+    "project_id": "roundup-1a434",
+    "storage_bucket": "roundup-1a434.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400448671982:android:c6663274f80865e02fa3ff",
+        "android_client_info": {
+          "package_name": "com.roundup.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvFuXeBq12LQ9TDajR1xXVmSc_Ebk8eO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

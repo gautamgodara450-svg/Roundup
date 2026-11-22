@@ -1,0 +1,20 @@
+diff --git a/node_modules/react-native-compressor/android/src/main/java/com/reactnativecompressor/Video/VideoCompressionProfile.kt b/node_modules/react-native-compressor/android/src/main/java/com/reactnativecompressor/Video/VideoCompressionProfile.kt
+index 1111111..2222222 100644
+--- a/node_modules/react-native-compressor/android/src/main/java/com/reactnativecompressor/Video/VideoCompressionProfile.kt
++++ b/node_modules/react-native-compressor/android/src/main/java/com/reactnativecompressor/Video/VideoCompressionProfile.kt
+@@ -20,4 +20,4 @@ object VideoCompressionProfileFactory {
+-    private const val MAX_FRAME_RATE = 60
++    private const val MAX_FRAME_RATE = 30
+ 
+     fun createAuto(
+         sourceWidth: Int,
+diff --git a/node_modules/react-native-compressor/ios/Video/VideoMain.swift b/node_modules/react-native-compressor/ios/Video/VideoMain.swift
+--- a/node_modules/react-native-compressor/ios/Video/VideoMain.swift
++++ b/node_modules/react-native-compressor/ios/Video/VideoMain.swift
+@@ -167,3 +167,3 @@
+-        // Cap at 60 fps. 30 fps cap silently halved 60 fps recordings and
+-        // produced visibly choppy output.
+-        return min(max(nominalFrameRate, 1), 60)
++        // Roundup: keep the same upload frame-rate cap on iOS and Android.
++        // Preserve recordings below 30 fps without inventing duplicate frames.
++        return min(max(nominalFrameRate, 1), 30)

@@ -1,0 +1,21 @@
+diff --git a/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt b/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt
+index 3949ac9..fd3ebaf 100644
+--- a/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt
++++ b/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt
+@@ -56,7 +56,15 @@ class ScreensModule(
+ 
+     private fun setupFabric() {
+         val fabricUIManager =
+-            UIManagerHelper.getUIManager(reactContext, UIManagerType.FABRIC) as FabricUIManager
++            UIManagerHelper.getUIManager(reactContext, UIManagerType.FABRIC) as? FabricUIManager
++        if (fabricUIManager == null) {
++            // During a cold bridgeless start the TurboModule can be created a
++            // frame before Fabric registers its UIManager. Crashing here leaves
++            // the app on React Native's red screen. onHostResume calls this
++            // method again once the surface is ready, so safely defer setup.
++            Log.w("[RNScreens]", "Fabric UIManager is not ready; deferring setup.")
++            return
++        }
+         proxy?.apply {
+             nativeAddMutationsListener(fabricUIManager)
+         }

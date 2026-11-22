@@ -1,0 +1,21 @@
+// Explicit local-only helper for retrying native startup work after a completed
+// JS bundle. Never use for releases or when any runtime JS/config changed.
+gradle.projectsEvaluated {
+    def appProject = rootProject.findProject(':app')
+    if (appProject == null) return
+    appProject.tasks.named('createBundleBenchmarkJsAndAssets').configure {
+        onlyIf {
+            def bundle = appProject.file('build/generated/assets/react/benchmark/index.android.bundle')
+            if (!bundle.isFile()) throw new GradleException('No completed benchmark bundle is available.')
+            def runtimeFiles = appProject.fileTree(appProject.rootDir.parentFile) {
+                include 'src/**/*.ts', 'src/**/*.tsx', 'src/**/*.js', 'src/**/*.jsx'
+                include 'App.tsx', 'index.js', 'package.json', 'babel.config.js', 'metro.config.js', '.env'
+            }
+            if (runtimeFiles.any { it.lastModified() > bundle.lastModified() }) {
+                throw new GradleException('Runtime source changed after the bundle. Run the normal benchmark build.')
+            }
+            logger.lifecycle('Reusing verified current benchmark JS bundle; native tasks still run.')
+            return false
+        }
+    }
+}

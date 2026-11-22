@@ -1,0 +1,55 @@
+import type { NavigatorScreenParams } from '@react-navigation/native';
+import type { MainTabParamList } from './IndependentMainTabNavigator';
+
+export type RootStackParamList = {
+  Login: undefined;
+  ForgotPassword: undefined;
+  ResetPassword: { userId?: string; secret?: string } | undefined;
+  CompleteProfile: { email?: string; name?: string } | undefined;
+  Signup: undefined;
+  AppearanceSetup: { userId: string };
+  MainTabs: NavigatorScreenParams<MainTabParamList> | undefined;
+  Conversation: {
+    uid?: string;
+    name?: string;
+    avatar?: string;
+    online?: boolean;
+    focusMessageId?: string;
+    roomId?: string;
+    ownerId?: string;
+    folder?: 'chats' | 'requests' | 'archived';
+  } | undefined;
+  ConversationInfo: { uid: string; conversationId?: string; name?: string; avatar?: string };
+  ConversationSearch: { uid: string; conversationId?: string; name?: string; avatar?: string };
+  Search: undefined;
+  Notification: undefined;
+  Profile: undefined;
+  OtherUserProfile: { uid?: string } | undefined;
+  Followers: { tab?: 'Followers' | 'Following'; userId?: string } | undefined;
+  ProfilePosts: { postId: string; userId: string };
+  CreatePost: { mode?: 'brief' | 'media' | 'vid' } | undefined;
+  CommentScreen: { postId?: string } | undefined;
+  BriefPost: { postId: string };
+  ImageViewer: {
+    image?: string;
+    images?: string[];
+    initialIndex?: number;
+    time?: string;
+    username?: string;
+  } | undefined;
+  VideoViewer: { video?: string; title?: string } | undefined;
+  EditProfile: undefined;
+  PersonalInformation: undefined;
+  ChangePassword: undefined;
+  SavedPosts: undefined;
+  HiddenPosts: undefined;
+  BlockedUsers: undefined;
+  Privacy: undefined;
+  NotificationSettings: undefined;
+  HelpSupport: undefined;
+  About: undefined;
+  PrivacyPolicy: undefined;
+  Terms: undefined;
+  DeleteAccount: undefined;
+  SupportCenter: { mode?: 'bug' | 'contact' | 'faq' | 'feature' | 'help' } | undefined;
+};
